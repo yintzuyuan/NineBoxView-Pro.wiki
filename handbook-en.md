@@ -49,9 +49,9 @@ From left to right:
 
 | Icon | Function | Description |
 |------|----------|-------------|
-| Sun/Moon | Light/Dark Mode Toggle | Switch the display mode of the grid area (excluding sidebar) |
-| Eye | Display Toggle | Toggle the display of reference and locked glyphs. When off, the grid shows only the current editing glyph |
-| Panel | Sidebar Toggle | Show/Hide the sidebar panel |
+| 👁 | Display Toggle | Toggle the display of reference and locked glyphs. When off, the grid shows only the current editing glyph |
+| ☀️/🌙 | Light/Dark Mode Toggle | Switch the display mode of the grid area (excluding sidebar) |
+| 🪟 | Sidebar Toggle | Show/Hide the sidebar panel |
 
 > **Tip**: When the main window is not in focus, toolbar icons become translucent (rather than hidden) so you can still see their positions while editing.
 
