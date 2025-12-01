@@ -787,7 +787,7 @@ Online documentation: [NineBoxView Pro Official Website](#)
 If you encounter issues or have feature suggestions while using the plugin, feel free to contact us through:
 
 - **Email**: yintzuyuan@erikyin.net
-- **GitHub Issues**: [BoxView-Pro Issues](https://github.com/yintzuyuan/NineBoxView-Pro/issues)
+- **GitHub Issues**: [NineBoxView-Pro Issues](https://github.com/yintzuyuan/NineBoxView-Pro/issues)
 
 ### About the Author
 

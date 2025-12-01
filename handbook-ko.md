@@ -787,7 +787,7 @@ print("NineBoxView 창 설정이 리셋되었습니다. Glyphs.app을 다시 시
 사용 중 문제가 발생하거나 기능 제안이 있으시면 다음 방법으로 문의하세요:
 
 - **Email**: yintzuyuan@erikyin.net
-- **GitHub Issues**: [BoxView-Pro Issues](https://github.com/yintzuyuan/NineBoxView-Pro/issues)
+- **GitHub Issues**: [NineBoxView-Pro Issues](https://github.com/yintzuyuan/NineBoxView-Pro/issues)
 
 ### 개발자 정보
 

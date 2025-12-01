@@ -787,7 +787,7 @@ print("NineBoxView 窗口设定已重设，请重新启动 Glyphs.app")
 如果您在使用过程中遇到问题或有功能建议，欢迎通过以下方式联系：
 
 - **Email**：yintzuyuan@erikyin.net
-- **GitHub Issues**：[BoxView-Pro Issues](https://github.com/yintzuyuan/NineBoxView-Pro/issues)
+- **GitHub Issues**：[NineBoxView-Pro Issues](https://github.com/yintzuyuan/NineBoxView-Pro/issues)
 
 ### 关于作者
 
