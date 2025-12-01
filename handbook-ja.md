@@ -787,7 +787,7 @@ print("NineBoxView ウィンドウ設定がリセットされました。Glyphs.
 使用中に問題が発生した場合や機能の提案がある場合は、以下の方法でお問い合わせください：
 
 - **Email**：yintzuyuan@erikyin.net
-- **GitHub Issues**：[NineBoxView-dev Issues](https://github.com/yintzuyuan/NineBoxView-dev/issues)
+- **GitHub Issues**：[BoxView-Pro Issues](https://github.com/yintzuyuan/NineBoxView-Pro/issues)
 
 ### 作者について
 
